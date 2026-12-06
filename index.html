@@ -27,7 +27,18 @@
           class="header__logo"
         />
       </a>
-      <nav class="header__navbar">
+      <nav class="header__navbar" aria-label="Основная навигация">
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="header__toggle"
+          aria-label="Меню"
+        />
+        <ul class="header__links">
+          <li><a href="#advantages" class="header__link">Преимущества</a></li>
+          <li><a href="#courses" class="header__link">Курсы</a></li>
+          <li><a href="#request" class="header__link">Заявка</a></li>
+        </ul>
         <button
           class="header__btn header__btn-language"
           type="button"
