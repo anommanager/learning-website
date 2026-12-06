@@ -1,0 +1,9 @@
+@import "reset.css";
+@import "variables.css";
+@import "base.css";
+@import "sections/header.css";
+@import "sections/hero.css";
+@import "sections/advantages.css";
+@import "sections/courses.css";
+@import "sections/request.css";
+@import "sections/footer.css";

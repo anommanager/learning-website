@@ -1,0 +1,97 @@
+.courses {
+  padding: 80px 0;
+  color: var(--color-text-on-dark);
+  background-color: var(--color-dark);
+}
+
+.courses__title {
+  margin-bottom: 40px;
+  font-size: clamp(26px, 4vw, 36px);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.courses__cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid var(--color-dark-3);
+  background-color: var(--color-dark);
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: var(--color-primary);
+}
+
+.card__label {
+  align-self: flex-start;
+  padding: 0 6px;
+  border: 1px solid var(--color-accent);
+  font-size: 14px;
+  color: var(--color-accent);
+}
+
+.card__title {
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.card__description {
+  color: var(--color-muted);
+}
+
+.card__info {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 16px;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.card__level,
+.card__hours {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card__icon {
+  width: 16px;
+  height: 16px;
+}
+
+.card--all {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 120px;
+  font-size: 20px;
+  font-weight: 600;
+  background-color: var(--color-dark-2);
+}
+
+@media (min-width: 600px) {
+  .courses__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .courses__cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

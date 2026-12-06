@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FireSchool школа программирования с нуля</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <header class="header">
+      <a href="#top" class="header__home">
+        <img
+          src="assets/navbar/fire.svg"
+          alt="FireSchool, на главную"
+          class="header__logo"
+        />
+      </a>
+      <nav class="header__navbar">
+        <button
+          class="header__btn header__btn-language"
+          type="button"
+          aria-label="Сменить язык"
+        >
+          <img src="assets/navbar/language.svg" alt="" />
+        </button>
+        <label for="menu-toggle" class="header__btn header__btn-menu">
+          <img src="assets/navbar/menu.svg" alt="" />
+        </label>
+        <button class="header__btn header__btn-sign-in" type="button">
+          Войти
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 class="hero__title" id="hero-title">
+          Школа программирования
+          <span class="hero__accent">FireSchool</span>
+        </h1>
+        <p class="hero__description">
+          Научись создавать технологии и формировать мир вокруг себя.
+        </p>
+        <a class="hero__btn" href="#courses">Выбрать курс</a>
+      </section>
+
+      <section
+        class="advantages"
+        id="advantages"
+        aria-labelledby="advantages-title"
+      >
+        <div class="container">
+          <h2 class="advantages__title" id="advantages-title">
+            Почему выбирают FireSchool
+          </h2>
+          <div class="advantages__cards">
+          <article class="advantages__card">
+            <img
+              src="assets/advantages/community.svg"
+              alt=""
+              class="adv-card__icon"
+            />
+            <h3 class="adv-card__title">Живое сообщество</h3>
+            <p class="adv-card__description">
+              Общайтесь со студентами, выпускниками и наставниками. Поддержка
+              рядом, когда что-то не получается.
+            </p>
+          </article>
+          <article class="advantages__card">
+            <img
+              src="assets/advantages/price.svg"
+              alt=""
+              class="adv-card__icon"
+            />
+            <h3 class="adv-card__title">Доступное обучение</h3>
+            <p class="adv-card__description">
+              Бесплатный старт и понятные цены. Платите только за то, что
+              действительно хотите изучать.
+            </p>
+          </article>
+          <article class="advantages__card">
+            <img
+              src="assets/advantages/certificate.svg"
+              alt=""
+              class="adv-card__icon"
+            />
+            <h3 class="adv-card__title">Сертификаты</h3>
+            <p class="adv-card__description">
+              Получайте подтверждённые сертификаты по востребованным
+              технологиям и добавляйте их в резюме.
+            </p>
+          </article>
+          <article class="advantages__card">
+            <img
+              src="assets/advantages/roadmap.svg"
+              alt=""
+              class="adv-card__icon"
+            />
+            <h3 class="adv-card__title">Программа с нуля</h3>
+            <p class="adv-card__description">
+              Последовательные курсы с практикой на проектах: от первой строки
+              кода до собственного портфолио.
+            </p>
+          </article>
+        </div>
+        </div>
+      </section>
+
+      <section class="courses" id="courses" aria-labelledby="courses-title">
+        <div class="container">
+          <h2 class="courses__title" id="courses-title">Каталог курсов</h2>
+          <div class="courses__cards">
+          <a href="#request" class="card">
+            <div class="card__label">Python</div>
+            <h3 class="card__title">Python для начинающих</h3>
+            <p class="card__description">
+              Освойте основы Python с нуля: отработайте базовые понятия и
+              соберите небольшие проекты.
+            </p>
+            <div class="card__info">
+              <div class="card__level">
+                <img src="assets/courses/level.svg" alt="" class="card__icon" />
+                <span>Для новичков</span>
+              </div>
+              <div class="card__hours">
+                <img src="assets/courses/clock.svg" alt="" class="card__icon" />
+                <span>5 часов</span>
+              </div>
+            </div>
+          </a>
+          <a href="#request" class="card">
+            <div class="card__label">Основы</div>
+            <h3 class="card__title">Компьютер и интернет с нуля</h3>
+            <p class="card__description">
+              Разберитесь, как устроены компьютер, интернет и инструменты
+              веб-разработчика.
+            </p>
+            <div class="card__info">
+              <div class="card__level">
+                <img src="assets/courses/level.svg" alt="" class="card__icon" />
+                <span>Для новичков</span>
+              </div>
+              <div class="card__hours">
+                <img src="assets/courses/clock.svg" alt="" class="card__icon" />
+                <span>2 часа</span>
+              </div>
+            </div>
+          </a>
+          <a href="#request" class="card">
+            <div class="card__label">HTML</div>
+            <h3 class="card__title">Основы HTML</h3>
+            <p class="card__description">
+              Научитесь верстать простые страницы: добавлять текст,
+              изображения и ссылки с помощью HTML-тегов.
+            </p>
+            <div class="card__info">
+              <div class="card__level">
+                <img src="assets/courses/level.svg" alt="" class="card__icon" />
+                <span>Для новичков</span>
+              </div>
+              <div class="card__hours">
+                <img src="assets/courses/clock.svg" alt="" class="card__icon" />
+                <span>3 часа</span>
+              </div>
+            </div>
+          </a>
+          <a href="#request" class="card card--all">
+            Все курсы
+            <span aria-hidden="true">»</span>
+          </a>
+        </div>
+        </div>
+      </section>
+
+      <section class="request" id="request" aria-labelledby="request-title">
+        <div class="container">
+          <h2 class="request__title" id="request-title">Оставить заявку</h2>
+          <form class="request__form" action="#" method="post">
+            <div class="request__field">
+              <label for="name" class="request__label">Имя</label>
+              <input
+                type="text"
+                class="request__input"
+                id="name"
+                name="name"
+                autocomplete="name"
+                minlength="2"
+                maxlength="60"
+                required
+              />
+            </div>
+            <div class="request__field">
+              <label for="email" class="request__label">Email</label>
+              <input
+                type="email"
+                class="request__input"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="request__field">
+              <label for="phone" class="request__label">
+                Телефон (необязательно)
+              </label>
+              <input
+                type="tel"
+                class="request__input"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                aria-describedby="phone-hint"
+              />
+              <p class="request__hint" id="phone-hint">
+                Например: +8 800 555 3535
+              </p>
+            </div>
+            <div class="request__field">
+              <label for="course" class="request__label">Курс</label>
+              <select class="request__input" id="course" name="course" required>
+                <option value="" selected disabled>Выберите курс</option>
+                <option value="python">Python для начинающих</option>
+                <option value="basics">Компьютер и интернет с нуля</option>
+                <option value="html">Основы HTML</option>
+              </select>
+            </div>
+            <div class="request__field request__field--wide">
+              <label for="message" class="request__label">
+                Сообщение (необязательно)
+              </label>
+              <textarea
+                name="message"
+                id="message"
+                class="request__input request__input--textarea"
+                rows="3"
+                maxlength="500"
+              ></textarea>
+            </div>
+            <label class="request__agree">
+              <input type="checkbox" name="agree" required />
+              <span>Согласен с обработкой персональных данных</span>
+            </label>
+            <button class="request__btn btn" type="submit">Отправить заявку</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <nav class="footer__columns" aria-label="Нижняя навигация">
+          <div class="footer__col">
+            <h2 class="footer__title">Курсы</h2>
+            <ul class="footer__list">
+              <li>
+                <a href="#" class="footer__link">Для начинающих</a>
+              </li>
+              <li>
+                <a href="#" class="footer__link">Для продолжающих</a>
+              </li>
+              <li>
+                <a href="#" class="footer__link">Для профессионалов</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h2 class="footer__title">Компания</h2>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">О нас</a></li>
+              <li>
+                <a href="#" class="footer__link">Преподаватели</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h2 class="footer__title">Поддержка</h2>
+            <ul class="footer__list">
+              <li>
+                <a href="#" class="footer__link">Частые вопросы</a>
+              </li>
+              <li><a href="#" class="footer__link">Контакты</a></li>
+              <li>
+                <a href="#" class="footer__link">Условия использования</a>
+              </li>
+              <li>
+                <a href="#" class="footer__link">
+                  Политика конфиденциальности
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+        <p class="footer__copy">© 2026 FireSchool</p>
+      </div>
+    </footer>
+  </body>
+</html>
